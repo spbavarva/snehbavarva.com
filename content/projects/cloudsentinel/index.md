@@ -122,8 +122,6 @@ Then open the dashboard, enter your AWS credentials, pick the services you want 
 
 The frontend streams progress events in real time — you can see exactly what stage the scan is at.
 
-{{< figure src="/images/cloudsentinel-scanning.png" alt="Scanning Progress" caption=" " align="center" >}}
-
 {{<seperator>}}
 
 
